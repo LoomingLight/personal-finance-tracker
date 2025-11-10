@@ -1,7 +1,20 @@
-# personal-finance-tracker
-This Python-based command-line application helps you take control of your personal finances by allowing you to record expenses with names, categories, and amounts. Expenses are saved in a CSV file for persistent tracking. The app summarizes your spending by category, calculates total expenses, and monitors your remaining monthly budget. Additionally, it provides a daily budget guide to keep your spending on track throughout the month. The user-friendly console interface is enhanced with clear visual indicators and emojis for better engagement.
+💸 Personal Finance Tracker
 
-Built to foster smart budgeting habits, this tool is perfect for anyone wanting a straightforward way to stay financially aware and avoid overspending.
+Take control of your money with this simple yet powerful Python command-line tool. Personal Finance Tracker helps you log daily expenses, categorize spending, and stay within your monthly budget. All from the comfort of your terminal.
+
+✨ Key Features
+
+📝 Easy Expense Logging: Quickly record transactions with a name, category, and amount.
+
+📂 CSV Persistence: All your data is safely stored in a local CSV file for easy access and backup.
+
+📊 Smart Summaries: Get instant insights into your total spending and see exactly where your money goes by category.
+
+🎯 Budget Tracking: Set a monthly budget and see your remaining balance in real-time.
+
+📅 Daily Guides: receive actionable advice on how much you can spend per day to stay on track.
+
+🎨 User-Friendly CLI: A clean console interface with visual indicators and emojis makes managing finances engaging.
 
 Picture below for reference:
 
